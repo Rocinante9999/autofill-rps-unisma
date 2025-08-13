@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS Unisma</title>
+    </head>
+<body>
+    <div class="cover-page page">
+        <div class="cover-container">
+            <img src="{{LOGO_SRC}}" alt="Logo UNISMA" class="cover-logo">
+            <h1 class="cover-title">RENCANA PEMBELAJARAN SEMESTER (RPS)</h1>
+
+            <table class="cover-table">
+                <tr>
+                    <td class="cover-label">Mata Kuliah</td>
+                    <td class="cover-value">{{COVER_MATKUL}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">Semester</td>
+                    <td class="cover-value">{{COVER_SEMESTER}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">Kode Mata Kuliah</td>
+                    <td class="cover-value">{{COVER_KODE_MK}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">Rumpun Mata Kuliah</td>
+                    <td class="cover-value">{{COVER_RUMPUN}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">MK Prasyarat</td>
+                    <td class="cover-value">{{COVER_PRASYARAT}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">Dosen Pengembang RPS</td>
+                    <td class="cover-value">{{COVER_PENGEMBANG}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">Dosen Pengampu MK</td>
+                    <td class="cover-value">{{COVER_PENGAMPU}}</td>
+                </tr>
+                 <tr>
+                    <td class="cover-label">Tanggal Pengesahan</td>
+                    <td class="cover-value">{{COVER_PENGESAHAN}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">Program Studi</td>
+                    <td class="cover-value">{{COVER_PRODI}}</td>
+                </tr>
+                <tr>
+                    <td class="cover-label">Program</td>
+                    <td class="cover-value">{{COVER_PROGRAM}}</td>
+                </tr>
+            </table>
+
+            <div class="cover-footer">
+                UNIVERSITAS ISLAM MALANG<br>
+                TAHUN {{TAHUN}}
+            </div>
+        </div>
+    </div>
+
+    <div class="details-page page">
+        <table class="header-table">
+            <tr>
+                <td class="logo-cell">
+                    <img src="{{LOGO_SRC}}" alt="Logo UNISMA" class="logo">
+                </td>
+                <td class="program-studi-cell">
+                    <div class="program-studi">
+                        PROGRAM SARJANA<br>
+                        UNIVERSITAS ISLAM MALANG<br>
+                        PROGRAM STUDI TEKNIK ELEKTRO
+                    </div>
+                </td>
+            </tr>
+        </table>
+        <div class="main-title">RENCANA PEMBELAJARAN SEMESTER (RPS)</div>
+        <table class="content-table">
+            <tr>
+                <td class="col-1 label-cell">Mata Kuliah/Semester</td>
+                <td class="col-2 label-cell">Dosen Pengampu</td>
+                <td class="col-3 label-cell">Kode Mata Kuliah</td>
+                <td class="col-4 label-cell">Bobot SKS: {{BOBOT_SKS}}</td>
+            </tr>
+            <tr>
+                <td class="value-cell">{{NAMA_MATKUL}}</td>
+                <td class="value-cell">{{DOSEN_PENGAMPU}}</td>
+                <td class="value-cell">{{KODE_MK}}</td>
+                <td class="value-cell">Teori: {{TEORI_PERCENT}}% Praktik: {{PRAKTIK_PERCENT}}%</td>
+            </tr>
+            <tr>
+                <td class="label-cell">Otorisasi/Pengesahan</td>
+                <td class="label-cell">Dosen Pengembang RPS</td>
+                <td class="label-cell">Ketua Program Studi</td>
+                <td class="label-cell">Wakil Dekan I/Asdir I</td>
+            </tr>
+            <tr class="otorisasi-nama">
+                <td class="label-cell">&nbsp;</td>
+                <td class="value-cell">{{DOSEN_PENGEMBANG}}</td>
+                <td class="value-cell">{{KAPRODI}}</td>
+                <td class="value-cell">{{WAKIL_DEKAN}}</td>
+            </tr>
+            <tr>
+                <td class="cell-title" colspan="4">Capaian Pembelajaran</td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <b>Capaian Pembelajaran Lulusan (CPL) Prodi yang Dibebankan pada Mata Kuliah</b>
+                    <div class="list-container">{{CPL_PRODI}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <b>Capaian Pembelajaran Mata Kuliah (CP-MK)</b>
+                    <div class="list-container">{{CP_MK}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <b>Output Mata Kuliah</b>
+                    <div class="list-container">{{OUTPUT_MK}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <b>Outcome yang Diharapkan</b>
+                    <div class="list-container">{{OUTCOME_DHP}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <b>Deskripsi Singkat Mata Kuliah</b>
+                    <div class="list-container-single">{{DESKRIPSI_MK}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <b>Materi</b>
+                    <div class="list-container">{{MATERI}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <b>Pustaka</b>
+                    <div class="list-container">{{PUSTAKA}}</div>
+                </td>
+            </tr>
+            <tr>
+                <td class="cell-title" colspan="4">Rencana Asesmen dan Evaluasi</td>
+            </tr>
+            <tr>
+                <td colspan="4">
+                    <table class="assessment-table">
+                        <thead>
+                            <tr>
+                                <th rowspan="2">Komponen / Metode Penilaian</th>
+                                <th rowspan="2">Prosentase CPMK</th>
+                                <th colspan="5">CPMK</th>
+                            </tr>
+                            <tr>
+                                <th>1</th>
+                                <th>2</th>
+                                <th>3</th>
+                                <th>4</th>
+                                <th>5</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{METODE_1}}</td>
+                                <td>{{PERSEN_1}}</td>
+                                <td>{{CPMK_1_1}}</td>
+                                <td>{{CPMK_1_2}}</td>
+                                <td>{{CPMK_1_3}}</td>
+                                <td>{{CPMK_1_4}}</td>
+                                <td>{{CPMK_1_5}}</td>
+                            </tr>
+                            <tr>
+                                <td>{{METODE_2}}</td>
+                                <td>{{PERSEN_2}}</td>
+                                <td>{{CPMK_2_1}}</td>
+                                <td>{{CPMK_2_2}}</td>
+                                <td>{{CPMK_2_3}}</td>
+                                <td>{{CPMK_2_4}}</td>
+                                <td>{{CPMK_2_5}}</td>
+                            </tr>
+                            <tr>
+                                <td>{{METODE_3}}</td>
+                                <td>{{PERSEN_3}}</td>
+                                <td>{{CPMK_3_1}}</td>
+                                <td>{{CPMK_3_2}}</td>
+                                <td>{{CPMK_3_3}}</td>
+                                <td>{{CPMK_3_4}}</td>
+                                <td>{{CPMK_3_5}}</td>
+                            </tr>
+                             <tr>
+                                <td>{{METODE_4}}</td>
+                                <td>{{PERSEN_4}}</td>
+                                <td>{{CPMK_4_1}}</td>
+                                <td>{{CPMK_4_2}}</td>
+                                <td>{{CPMK_4_3}}</td>
+                                <td>{{CPMK_4_4}}</td>
+                                <td>{{CPMK_4_5}}</td>
+                            </tr>
+                            <tr>
+                                <td>{{METODE_5}}</td>
+                                <td>{{PERSEN_5}}</td>
+                                <td>{{CPMK_5_1}}</td>
+                                <td>{{CPMK_5_2}}</td>
+                                <td>{{CPMK_5_3}}</td>
+                                <td>{{CPMK_5_4}}</td>
+                                <td>{{CPMK_5_5}}</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td>Total</td>
+                                <td>100</td>
+                                <td colspan="5"></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </td>
+            </tr>
+        </table>
+
+        <div class="page-break"></div>
+        
+        <table class="weekly-plan-table">
+            <thead>
+                <tr>
+                    <th rowspan="2">Minggu Ke-</th>
+                    <th rowspan="2">Kemampuan Akhir tiap Tahapan Belajar (Sub CPMK)</th>
+                    <th colspan="2">Penilaian</th>
+                    <th colspan="2">Bentuk Pembelajaran; Metode dan Media Pembelajaran; Pengalaman Belajar Mahasiswa</th>
+                    <th rowspan="2">Estimasi Waktu</th>
+                    <th rowspan="2">Rincian Materi Pembelajaran; Pustaka</th>
+                    <th rowspan="2">Bobot Penilaian</th>
+                </tr>
+                <tr>
+                    <th>Indikator Penilaian</th>
+                    <th>Metode Penilaian</th>
+                    <th>Daring</th>
+                    <th>Luring</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>{{KEMAMPUAN_1}}</td>
+                    <td>{{INDIKATOR_1}}</td>
+                    <td>{{METODE_NILAI_1}}</td>
+                    <td>{{DARING_1}}</td>
+                    <td>{{LURING_1}}</td>
+                    <td>{{ESTIMASI_1}}</td>
+                    <td>{{MATERI_RINCI_1}}</td>
+                    <td>{{BOBOT_NILAI_1}}</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>{{KEMAMPUAN_2}}</td>
+                    <td>{{INDIKATOR_2}}</td>
+                    <td>{{METODE_NILAI_2}}</td>
+                    <td>{{DARING_2}}</td>
+                    <td>{{LURING_2}}</td>
+                    <td>{{ESTIMASI_2}}</td>
+                    <td>{{MATERI_RINCI_2}}</td>
+                    <td>{{BOBOT_NILAI_2}}</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>{{KEMAMPUAN_3}}</td>
+                    <td>{{INDIKATOR_3}}</td>
+                    <td>{{METODE_NILAI_3}}</td>
+                    <td>{{DARING_3}}</td>
+                    <td>{{LURING_3}}</td>
+                    <td>{{ESTIMASI_3}}</td>
+                    <td>{{MATERI_RINCI_3}}</td>
+                    <td>{{BOBOT_NILAI_3}}</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>{{KEMAMPUAN_4}}</td>
+                    <td>{{INDIKATOR_4}}</td>
+                    <td>{{METODE_NILAI_4}}</td>
+                    <td>{{DARING_4}}</td>
+                    <td>{{LURING_4}}</td>
+                    <td>{{ESTIMASI_4}}</td>
+                    <td>{{MATERI_RINCI_4}}</td>
+                    <td>{{BOBOT_NILAI_4}}</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>{{KEMAMPUAN_5}}</td>
+                    <td>{{INDIKATOR_5}}</td>
+                    <td>{{METODE_NILAI_5}}</td>
+                    <td>{{DARING_5}}</td>
+                    <td>{{LURING_5}}</td>
+                    <td>{{ESTIMASI_5}}</td>
+                    <td>{{MATERI_RINCI_5}}</td>
+                    <td>{{BOBOT_NILAI_5}}</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>{{KEMAMPUAN_6}}</td>
+                    <td>{{INDIKATOR_6}}</td>
+                    <td>{{METODE_NILAI_6}}</td>
+                    <td>{{DARING_6}}</td>
+                    <td>{{LURING_6}}</td>
+                    <td>{{ESTIMASI_6}}</td>
+                    <td>{{MATERI_RINCI_6}}</td>
+                    <td>{{BOBOT_NILAI_6}}</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>{{KEMAMPUAN_7}}</td>
+                    <td>{{INDIKATOR_7}}</td>
+                    <td>{{METODE_NILAI_7}}</td>
+                    <td>{{DARING_7}}</td>
+                    <td>{{LURING_7}}</td>
+                    <td>{{ESTIMASI_7}}</td>
+                    <td>{{MATERI_RINCI_7}}</td>
+                    <td>{{BOBOT_NILAI_7}}</td>
+                </tr>
+                <tr>
+                    <td colspan="9" class="uts-row">UTS</td>
+                </tr>
+                                <tr>
+                    <td>8</td>
+                    <td>{{KEMAMPUAN_8}}</td>
+                    <td>{{INDIKATOR_8}}</td>
+                    <td>{{METODE_NILAI_8}}</td>
+                    <td>{{DARING_8}}</td>
+                    <td>{{LURING_8}}</td>
+                    <td>{{ESTIMASI_8}}</td>
+                    <td>{{MATERI_RINCI_8}}</td>
+                    <td>{{BOBOT_NILAI_8}}</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>{{KEMAMPUAN_9}}</td>
+                    <td>{{INDIKATOR_9}}</td>
+                    <td>{{METODE_NILAI_9}}</td>
+                    <td>{{DARING_9}}</td>
+                    <td>{{LURING_9}}</td>
+                    <td>{{ESTIMASI_9}}</td>
+                    <td>{{MATERI_RINCI_9}}</td>
+                    <td>{{BOBOT_NILAI_9}}</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>{{KEMAMPUAN_10}}</td>
+                    <td>{{INDIKATOR_10}}</td>
+                    <td>{{METODE_NILAI_10}}</td>
+                    <td>{{DARING_10}}</td>
+                    <td>{{LURING_10}}</td>
+                    <td>{{ESTIMASI_10}}</td>
+                    <td>{{MATERI_RINCI_10}}</td>
+                    <td>{{BOBOT_NILAI_10}}</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>{{KEMAMPUAN_11}}</td>
+                    <td>{{INDIKATOR_11}}</td>
+                    <td>{{METODE_NILAI_11}}</td>
+                    <td>{{DARING_11}}</td>
+                    <td>{{LURING_11}}</td>
+                    <td>{{ESTIMASI_11}}</td>
+                    <td>{{MATERI_RINCI_11}}</td>
+                    <td>{{BOBOT_NILAI_11}}</td>
+                </tr>
+                <tr>
+                    <td>12 - 14</td>
+                    <td>{{KEMAMPUAN_12}}</td>
+                    <td>{{INDIKATOR_12}}</td>
+                    <td>{{METODE_NILAI_12}}</td>
+                    <td>{{DARING_12}}</td>
+                    <td>{{LURING_12}}</td>
+                    <td>{{ESTIMASI_12}}</td>
+                    <td>{{MATERI_RINCI_12}}</td>
+                    <td>{{BOBOT_NILAI_12}}</td>
+                </tr>
+                <tr>
+                    <td colspan="9" class="uts-row">UAS</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

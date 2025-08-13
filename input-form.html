@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Input Data RPS</title>
+    <style>
+        body { font-family: sans-serif; margin: 2em; background-color: #f4f4f4; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1, h2 { text-align: center; color: #0d4a26; }
+        hr { border: 1px solid #ddd; margin: 30px 0; }
+        fieldset { border: 1px solid #ccc; border-radius: 5px; padding: 15px; margin-bottom: 20px; }
+        legend { font-weight: bold; padding: 0 10px; color: #0d4a26;}
+        .form-group { margin-bottom: 15px; }
+        .form-inline { display: flex; gap: 20px; }
+        .form-inline .form-group { flex: 1; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input[type="text"], textarea { width: 98%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        textarea { resize: vertical; min-height: 100px; }
+        button { display: block; width: 100%; padding: 10px; background-color: #0d4a26; color: white; border: none; border-radius: 4px; font-size: 16px; cursor: pointer; margin-top: 20px; }
+        button:hover { background-color: #1a5f3a; }
+        .info { font-size: 0.9em; color: #666; }
+        .form-table { width: 100%; border-collapse: collapse; margin-bottom: 20px;}
+        .form-table th, .form-table td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        .form-table th { background-color: #f2f2f2; font-size: 0.9em; }
+        .form-table input[type="text"] { width: 95%; padding: 5px; border: 1px solid #ccc; border-radius: 3px; box-sizing: border-box;}
+        .form-table td:first-child input { text-align: left; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Form Input Data RPS</h1>
+        <form action="/generate-pdf" method="POST">
+            
+            <h2>Bagian 1: Halaman Sampul (Cover)</h2>
+            <fieldset>
+                <legend>Informasi Utama</legend>
+                <div class="form-group">
+                    <label for="cover_matkul">Mata Kuliah</label>
+                    <input type="text" id="cover_matkul" name="cover_matkul">
+                </div>
+                <div class="form-group">
+                    <label for="cover_semester">Semester</label>
+                    <input type="text" id="cover_semester" name="cover_semester">
+                </div>
+                <div class="form-group">
+                    <label for="cover_kode_mk">Kode Mata Kuliah</label>
+                    <input type="text" id="cover_kode_mk" name="cover_kode_mk">
+                </div>
+                <div class="form-group">
+                    <label for="cover_rumpun">Rumpun Mata Kuliah</label>
+                    <input type="text" id="cover_rumpun" name="cover_rumpun">
+                </div>
+                <div class="form-group">
+                    <label for="cover_prasyarat">MK Prasyarat</label>
+                    <input type="text" id="cover_prasyarat" name="cover_prasyarat">
+                </div>
+                <div class="form-group">
+                    <label for="cover_pengembang">Dosen Pengembang RPS</label>
+                    <input type="text" id="cover_pengembang" name="cover_pengembang">
+                </div>
+                <div class="form-group">
+                    <label for="cover_pengampu">Dosen Pengampu MK</label>
+                    <input type="text" id="cover_pengampu" name="cover_pengampu">
+                </div>
+                 <div class="form-group">
+                    <label for="cover_pengesahan">Tanggal Pengesahan</label>
+                    <input type="text" id="cover_pengesahan" name="cover_pengesahan">
+                </div>
+                <div class="form-group">
+                    <label for="cover_prodi">Program Studi</label>
+                    <input type="text" id="cover_prodi" name="cover_prodi">
+                </div>
+                <div class="form-group">
+                    <label for="cover_program">Program</label>
+                    <input type="text" id="cover_program" name="cover_program">
+                </div>
+                <div class="form-group">
+                    <label for="tahun">Tahun</label>
+                    <input type="text" id="tahun" name="tahun">
+                </div>
+            </fieldset>
+
+            <hr>
+
+            <h2>Bagian 2: Halaman Detail RPS</h2>
+            <fieldset>
+                <legend>Informasi Detail</legend>
+                <div class="form-group">
+                    <label for="nama_matkul">Nama Mata Kuliah / Semester (Detail)</label>
+                    <input type="text" id="nama_matkul" name="nama_matkul">
+                </div>
+                <div class="form-group">
+                    <label for="dosen_pengampu">Dosen Pengampu (Detail)</label>
+                    <input type="text" id="dosen_pengampu" name="dosen_pengampu">
+                </div>
+                <div class="form-group">
+                    <label for="kode_mk">Kode Mata Kuliah (Detail)</label>
+                    <input type="text" id="kode_mk" name="kode_mk">
+                </div>
+                <div class="form-group">
+                    <label for="bobot_sks">Bobot SKS</label>
+                    <input type="text" id="bobot_sks" name="bobot_sks">
+                </div>
+                <div class="form-group">
+                    <label for="teori_percent">Persentase Teori (%)</label>
+                    <input type="text" id="teori_percent" name="teori_percent" value="40">
+                </div>
+                <div class="form-group">
+                    <label for="praktik_percent">Persentase Praktik (%)</label>
+                    <input type="text" id="praktik_percent" name="praktik_percent" value="60">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Otorisasi</legend>
+                <div class="form-group">
+                    <label for="dosen_pengembang">Dosen Pengembang RPS (Detail)</label>
+                    <input type="text" id="dosen_pengembang" name="dosen_pengembang">
+                </div>
+                <div class="form-group">
+                    <label for="kaprodi">Ketua Program Studi</label>
+                    <input type="text" id="kaprodi" name="kaprodi">
+                </div>
+                <div class="form-group">
+                    <label for="wakil_dekan">Wakil Dekan I / Asdir I</label>
+                    <input type="text" id="wakil_dekan" name="wakil_dekan">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Capaian & Deskripsi</legend>
+                <div class="form-group">
+                    <label for="deskripsi_mk">Deskripsi Singkat Mata Kuliah</label>
+                    <textarea id="deskripsi_mk" name="deskripsi_mk"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="cpl_prodi">CPL Prodi</label>
+                    <p class="info">Pisahkan setiap poin dengan baris baru (Enter).</p>
+                    <textarea id="cpl_prodi" name="cpl_prodi"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="cp_mk">CP Mata Kuliah</label>
+                    <p class="info">Pisahkan setiap poin dengan baris baru (Enter).</p>
+                    <textarea id="cp_mk" name="cp_mk"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="output_mk">Output Mata Kuliah</label>
+                    <p class="info">Pisahkan setiap poin dengan baris baru (Enter).</p>
+                    <textarea id="output_mk" name="output_mk"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="outcome_dhp">Outcome yang Diharapkan</label>
+                    <p class="info">Pisahkan setiap poin dengan baris baru (Enter).</p>
+                    <textarea id="outcome_dhp" name="outcome_dhp"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="materi">Materi</label>
+                    <p class="info">Pisahkan setiap poin dengan baris baru (Enter).</p>
+                    <textarea id="materi" name="materi"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="pustaka">Pustaka</label>
+                    <p class="info">Pisahkan setiap poin dengan baris baru (Enter).</p>
+                    <textarea id="pustaka" name="pustaka"></textarea>
+                </div>
+            </fieldset>
+            
+            <hr>
+
+            <h2>Bagian 3: Rencana Asesmen dan Evaluasi</h2>
+            <table class="form-table">
+                <thead>
+                    <tr>
+                        <th>Komponen / Metode Penilaian</th>
+                        <th>Prosentase (%)</th>
+                        <th>CPMK 1</th>
+                        <th>CPMK 2</th>
+                        <th>CPMK 3</th>
+                        <th>CPMK 4</th>
+                        <th>CPMK 5</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <script>
+                        for (let i = 1; i <= 5; i++) {
+                            document.write(`
+                                <tr>
+                                    <td><input type="text" name="metode_${i}" placeholder="Komponen ${i}"></td>
+                                    <td><input type="text" name="persen_${i}"></td>
+                                    <td><input type="text" name="cpmk_${i}_1"></td>
+                                    <td><input type="text" name="cpmk_${i}_2"></td>
+                                    <td><input type="text" name="cpmk_${i}_3"></td>
+                                    <td><input type="text" name="cpmk_${i}_4"></td>
+                                    <td><input type="text" name="cpmk_${i}_5"></td>
+                                </tr>
+                            `);
+                        }
+                    </script>
+                </tbody>
+            </table>
+            
+            <hr>
+
+            <h2>Bagian 4: Rincian Rencana Kegiatan Pembelajaran</h2>
+            <p class="info">Isi data untuk 14 pertemuan sebelum UAS. Pisahkan setiap poin dengan baris baru (Enter) untuk membuat daftar bernomor.</p>
+            <script>
+                for (let i = 1; i <= 12; i++) {
+                    document.write(`
+                        <fieldset>
+                            <legend>Minggu ke-${i}</legend>
+                            <div class="form-group">
+                                <label for="kemampuan_${i}">Kemampuan Akhir (Sub CPMK)</label>
+                                <textarea id="kemampuan_${i}" name="kemampuan_${i}"></textarea>
+                            </div>
+                            <div class="form-inline">
+                                <div class="form-group">
+                                    <label for="indikator_${i}">Indikator Penilaian</label>
+                                    <textarea id="indikator_${i}" name="indikator_${i}"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="metode_nilai_${i}">Metode Penilaian</label>
+                                    <textarea id="metode_nilai_${i}" name="metode_nilai_${i}"></textarea>
+                                </div>
+                            </div>
+                             <div class="form-inline">
+                                <div class="form-group">
+                                    <label for="daring_${i}">Bentuk Pembelajaran (Daring)</label>
+                                    <textarea id="daring_${i}" name="daring_${i}"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="luring_${i}">Bentuk Pembelajaran (Luring)</label>
+                                    <textarea id="luring_${i}" name="luring_${i}"></textarea>
+                                </div>
+                            </div>
+                            <div class="form-inline">
+                                <div class="form-group">
+                                    <label for="estimasi_${i}">Estimasi Waktu</label>
+                                    <input type="text" id="estimasi_${i}" name="estimasi_${i}">
+                                </div>
+                                <div class="form-group">
+                                    <label for="bobot_nilai_${i}">Bobot Penilaian</label>
+                                    <input type="text" id="bobot_nilai_${i}" name="bobot_nilai_${i}">
+                                </div>
+                            </div>
+                             <div class="form-group">
+                                <label for="materi_rinci_${i}">Rincian Materi & Pustaka</label>
+                                <textarea id="materi_rinci_${i}" name="materi_rinci_${i}"></textarea>
+                            </div>
+                        </fieldset>
+                    `);
+                }
+            </script>
+            
+            <button type="submit">Buat PDF</button>
+        </form>
+    </div>
+</body>
+</html>
